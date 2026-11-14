@@ -1,3 +1,9 @@
 {
-  "main": "elf.js"
+  "scripts": {
+    "inception": "npx git log -1 --date=iso-strict --format=%cd $(git rev-list --max-parents=0 HEAD)"
+  },
+  "keywords": [
+    "deseoclaje",
+    "wishcycling"
+  ]
 }
