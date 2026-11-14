@@ -24,10 +24,13 @@ abbr { text-decoration: none }
 .sublime { font-weight: bold }
 blockquote { display: contents }
 .khalifa {
-  background-color: #bae;
-  background-image: conic-gradient(#bae, chartreuse, mediumpurple, blueviolet, skyblue, #bae, violet);
+  background-color: mediumturquoise;
+  background-image: conic-gradient(transparent, skyblue, chartreuse, transparent, violet);
   color: black;
   font: bold unset sans-serif;
+}
+.khalifa:focus {
+    background-image: unset;
 }
 
 p {
