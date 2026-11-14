@@ -12,12 +12,14 @@ kbd {
   mark { background: black; color: orchid }
   .bluev { background: blueviolet }
   .blues { background: midnightblue; color: deepskyblue }
+  .depth { color: skyblue }
   .raven  { background: black; color: violet }
   .bluev { color: paleturquoise }
   .jet  { background: black }
   .twins { background-image: linear-gradient(.3turn, purple, rebeccapurple, indigo)  }
-  .rom {  background-image: radial-gradient (blueviolet, transparent, darkviolet) }
+  .rom {  border-radius: 100%; background: blue }
   [href] { background: black; color: mediumpurple }
+  [href]:hover { color: salmon }
   ::selection { background: fuchsia; color: purple }
 }
 
@@ -30,9 +32,20 @@ kbd {
   .bluev { color: blueviolet }
   .jet  { color: black }
   .twins { background-image: linear-gradient(.4turn, deepskyblue, fuchsia)  }
-  .rom {  background-image: radial-gradient (transparent, skyblue, transparent) }
+  .rom {  border-radius: 100%; background: violet }
   [href] { background: silver; color: blue }
+  [href]:hover { color: rebeccapurple }
   ::selection { background: purple; color: fuchsia }
+}
+
+.khalifa {
+  background-color: mediumturquoise;
+  background-image: conic-gradient(transparent, skyblue, chartreuse, transparent, violet);
+  color: black;
+}
+
+.khalifa:focus {
+    background-image: unset;
 }
 
 /*

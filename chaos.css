@@ -23,15 +23,8 @@ abbr { text-decoration: none }
 .fantasy { font-family: fantasy }
 .sublime { font-weight: bold }
 blockquote { display: contents }
-.khalifa {
-  background-color: mediumturquoise;
-  background-image: conic-gradient(transparent, skyblue, chartreuse, transparent, violet);
-  color: black;
-  font: bold unset sans-serif;
-}
-.khalifa:focus {
-    background-image: unset;
-}
+.khalifa { font: bold unset sans-serif }
+.rite { margin-right: 0 }
 
 p {
   margin: 1ch auto;
@@ -74,19 +67,21 @@ header em {
 h1 { font-size: 1.382em; margin: 0 }
 h2 { font-size: 1.618em; font-weight: 500 }
 h3 { font-size: 1.382em; font-weight: 500 }
-mark { font: unset }
 dd { margin: 0 }
 
 section {
   display: flex;
   flex-flow: column;
-  align-items: center;
   margin: 2em -1em;
   padding: 1em;
 }
 
+section > * {
+  margin-inline: auto;
+}
+
 article {
-  margin: auto;
+  margin: 2em auto;
   display: flex;
   flex-flow: column;
 }
