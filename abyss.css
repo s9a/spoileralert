@@ -1,0 +1,58 @@
+.mnisota {
+  background: transparent conic-gradient(skyblue, deepskyblue);
+  color: black;
+}
+
+kbd { 
+  filter: grayscale(100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  html { background: indigo; color: silver }
+  mark { background: black; color: orchid }
+  .bluev { background: blueviolet }
+  .blues { background: midnightblue; color: deepskyblue }
+  .raven  { background: black; color: violet }
+  .bluev { color: paleturquoise }
+  .jet  { background: black }
+  .twins { background-image: linear-gradient(.3turn, purple, rebeccapurple, indigo)  }
+  .rom {  background-image: radial-gradient (blueviolet, transparent, darkviolet) }
+  [href] { background: black; color: mediumpurple }
+  ::selection { background: fuchsia; color: purple }
+}
+
+@media (prefers-color-scheme: light) {
+  html { background: silver; color: indigo }
+  mark { background: orchid; color: black }
+  .bluev { background: paleturquoise }
+  .blues { background: #99e; color: darkblue }
+  .raven { background: violet; color: black }
+  .bluev { color: blueviolet }
+  .jet  { color: black }
+  .twins { background-image: linear-gradient(.4turn, deepskyblue, fuchsia)  }
+  .rom {  background-image: radial-gradient (transparent, skyblue, transparent) }
+  [href] { background: silver; color: blue }
+  ::selection { background: purple; color: fuchsia }
+}
+
+/*
+iffy◒
+s9a.page/iffy color typhoon
+webmural.com/iffy thxyz hue
+*/
+.iyff {filter:hue-rotate(-20deg)}
+.ffiy {filter:hue-rotate(20deg)}
+.ffyi {filter:hue-rotate(10deg)}
+.yiff {filter:hue-rotate(-10deg)}
+.iffy {fill:var(--iffy);stroke:var(--yffi)}
+.yffi {fill:var(--yffi);stroke:var(--iffy)}
+.iffy.iffy {background-color:var(--iffy);color:var(--yffi)}
+.yffi.yffi {background-color:var(--yffi);color:var(--iffy)}
+.iffy ::selection {color:var(--iffy);background:var(--else)}
+.yffi ::selection {color:var(--yffi);background:var(--else)}
+.iffy *{background-color:transparent;color:unset;--else:aquamarine}
+.yffi *{background-color:transparent;color:unset;--else:dodgerblue}
+*{--iffy:midnightblue;--yffi:silver}
+@media (prefers-color-scheme:dark){*{--yffi:fuchsia}}
+@media (prefers-contrast:more){*{--iffy:black}}
+@media (prefers-contrast:less){*{--yffi:fuchsia}}
