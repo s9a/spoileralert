@@ -1,41 +1,71 @@
-.mnisota {
-  background: transparent conic-gradient(skyblue, deepskyblue);
-  color: black;
-}
-
-kbd { 
-  filter: grayscale(100%);
-}
+kbd { filter: grayscale(100%) }
+.mutt.mutt { filter: saturation(0%) }
+.triman { --triman: #0f695f }
 
 @media (prefers-color-scheme: dark) {
+  ::selection { color: indigo; background: #bae }
+  [href] { background: transparent; color: inherit }
+  [href]:hover { color: deepskyblue }
   html { background: indigo; color: silver }
-  mark { background: black; color: orchid }
+  .u4, .u3, .u2, .u1, .n1, .n2, .n3, .n4 { color: fuchsia }
+  .fuchsia { color: fuchsia }
+  .triman { background-color: var(--triman) }
+  .monochrome { color: #bbb; background: #222 }
+  .ocean { color: mediumturquoise }
+  .orchid { color: orchid }
+  .mobius { color: turquoise }
+  .mnisota { background-image: conic-gradient(mediumblue, darkblue) }
+  .omg { background: purple; color: salmon }
+  .shy { background-color: #515; color: #5ae }
+  .sky { color: #9be }
+  .bae { color: #bae }
+  .psych { box-shadow: 0 0 1ch 0 darkmagenta }
+  .bluet { box-shadow: 0 0 1ch 0 darkslategray }
   .bluev { background: blueviolet }
-  .blues { background: midnightblue; color: deepskyblue }
-  .depth { color: skyblue }
-  .raven  { background: black; color: violet }
+  .blues { background: midnightblue; color: skyblue }
+  .depth { color: #3be; background-color: #315 }
+  .raven  { color: violet; background-color: #222 }
   .bluev { color: paleturquoise }
   .jet  { background: black }
-  .twins { background-image: linear-gradient(.3turn, purple, rebeccapurple, indigo)  }
+  .coral  { background: coral }
+  .sense8 { background-color: rebeccapurple }
+  .twins { background-image: linear-gradient(.3turn, darkslategray, indigo, purple)  }
   .rom {  border-radius: 100%; background: blue }
-  [href] { background: black; color: mediumpurple }
-  [href]:hover { color: salmon }
-  ::selection { background: fuchsia; color: purple }
+}
+
+@media (prefers-contrast: more) {
+  html { background: black }
+  [href]:hover { background: black }
+  .u4, .u3, .u2, .u1, .n1, .n2, .n3, .n4 { color: #E9E }
+  .bluev { background: navy }
 }
 
 @media (prefers-color-scheme: light) {
+  ::selection { background: fuchsia; color: purple }
+  html { background: #eac; color: #212 }
   html { background: silver; color: indigo }
-  mark { background: orchid; color: black }
+  .u4, .u3, .u2, .u1, .n1, .n2, .n3, .n4 { color: mediumblue }
+  .fuchsia { background: fuchsia }
+  .triman { color: var(--triman) }
+  .ocean { background-color: mediumaquamarine }
+  .orchid { background-color: orchid }
+  .mobius { background-color: deepskyblue }
+  .mnisota { background-image: conic-gradient(skyblue, deepskyblue) }
+  .omg { background: salmon; color: purple }
+  .shy { color: darkviolet }
+  .sky { background-color: skyblue }
+  .psych { box-shadow: 0 0 1ex 0 plum }
   .bluev { background: paleturquoise }
-  .blues { background: #99e; color: darkblue }
-  .raven { background: violet; color: black }
+  .blues { background: dodgerblue; color: midnightblue }
+  .raven { background-color: #212; color: violet }
   .bluev { color: blueviolet }
   .jet  { color: black }
+  .sense8 { background-color: hotpink; color: indigo }
+  .omg { background-color: sandybrown }
   .twins { background-image: linear-gradient(.4turn, deepskyblue, fuchsia)  }
   .rom {  border-radius: 100%; background: violet }
   [href] { background: silver; color: blue }
   [href]:hover { color: rebeccapurple }
-  ::selection { background: purple; color: fuchsia }
 }
 
 .khalifa {
@@ -45,27 +75,23 @@ kbd {
 }
 
 .khalifa:focus {
-    background-image: unset;
+  background-image: unset;
 }
 
-/*
-iffy◒
-s9a.page/iffy color typhoon
-webmural.com/iffy thxyz hue
-*/
-.iyff {filter:hue-rotate(-20deg)}
-.ffiy {filter:hue-rotate(20deg)}
-.ffyi {filter:hue-rotate(10deg)}
-.yiff {filter:hue-rotate(-10deg)}
-.iffy {fill:var(--iffy);stroke:var(--yffi)}
-.yffi {fill:var(--yffi);stroke:var(--iffy)}
-.iffy.iffy {background-color:var(--iffy);color:var(--yffi)}
-.yffi.yffi {background-color:var(--yffi);color:var(--iffy)}
-.iffy ::selection {color:var(--iffy);background:var(--else)}
-.yffi ::selection {color:var(--yffi);background:var(--else)}
-.iffy *{background-color:transparent;color:unset;--else:aquamarine}
-.yffi *{background-color:transparent;color:unset;--else:dodgerblue}
-*{--iffy:midnightblue;--yffi:silver}
-@media (prefers-color-scheme:dark){*{--yffi:fuchsia}}
-@media (prefers-contrast:more){*{--iffy:black}}
-@media (prefers-contrast:less){*{--yffi:fuchsia}}
+.tp { background-color: transparent }
+.transparent { background: transparent }
+
+.pen { color: #6cd }
+.qen { color: #3be }
+.den { color: #e6d }
+.ben { color: #ea6 }
+
+/*  novile filters */
+.u4 { filter:hue-rotate:(-160deg) }
+.u3 { filter:hue-rotate:(-120deg) }
+.u2 { filter:hue-rotate(-80deg) }
+.u1 { filter:hue-rotate(-40deg) }
+.n1 { filter:hue-rotate(40deg) }
+.n2 { filter:hue-rotate(80deg) }
+.n3 { filter:hue-rotate:120deg) }
+.n4 { filter:hue-rotate:160deg) }

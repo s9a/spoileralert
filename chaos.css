@@ -2,23 +2,30 @@
 :focus { outline: thick double }
 :any-link { text-decoration-style: single }
 :any-link:hover { text-decoration-style: double }
-* { box-sizing: border-box }
+abbr { font-family: monospace }
 samp { font-family: inherit }
 del { text-decoration-style: dotted }
-ul { list-style-type: circle }
-li:focus-within { list-style-type: disc }
 menu { letter-spacing: 1pc; order: 111 }
 aside  { margin: 2em auto; padding: 1em }
-ul { margin: 2em auto }
+ul { margin: 2em auto; list-style-type: circle }
+.disc { list-style-type: disc }
+li:focus-within { list-style-type: disc }
+.nimbus { flex-flow: column; display: flex }
+.centre { text-align: center }
 dl { margin: 2em 0 3em 1em }
 dfn { font: bold 1.618em sans-serif }
-header i { font-style: unset }
-.spread { letter-spacing: 1pc }
 b strong { font-size: 1.618em }
-.stack { line-height: 1.236 }
+.byte { font-size: 1.382em  }
+.pyte { font-size: 1.236em  }
 .pad { padding: 1em }
+.squeeze { max-width: 18em }
+.spread { letter-spacing: 1pc }
+.surreal { float: inline-end }
+.surround {}
+.wavy { text-decoration-style: wavy }
+.winds { text-indent: 1ch }
+.widen { margin-inline: -2em; padding-inline: 3em 2em }
 abbr { text-decoration: none }
-[class] { contain: content }
 .hippen { font-size: 0; line-height: 0; margin: 0 }
 .fantasy { font-family: fantasy }
 .sublime { font-weight: bold }
@@ -26,15 +33,22 @@ blockquote { display: contents }
 .khalifa { font: bold unset sans-serif }
 .rite { margin-right: 0 }
 
+@media (orientation: landscape) {
+  .byte { font-size: 1.618em }
+}
+
 p {
-  margin: 1ch auto;
+  line-height: 1.382;
+  margin: 1ch auto 1em;
   max-width: 33em;
+  padding-inline: 1em;
+  padding-block: 0.618em;
 }
 
 html { 
   font-family: sans-serif;
   font-size: max(23px, 3vmin);
-  line-height: 1.5;
+  line-height: 1.618;
 }
 
 body {
@@ -42,12 +56,14 @@ body {
   flex-flow: column;
   margin: 0;
   overflow-wrap: anywhere;
+  border-top: 1ch dotted royalblue;
+  border-bottom: 1em dotted royalblue;
 }
 
 main {
   display: flex;
   flex-flow: column;
-  padding: 1em;
+  padding: 0;
 }
 
 del {
@@ -57,7 +73,7 @@ del {
 
 header {
   display: flow-root;
-  padding: 3ex 1ch;
+  padding: 1em;
 }
 
 header em {
@@ -72,7 +88,7 @@ dd { margin: 0 }
 section {
   display: flex;
   flex-flow: column;
-  margin: 2em -1em;
+  margin: 2em -1em 3em;
   padding: 1em;
 }
 
@@ -89,14 +105,11 @@ article {
 footer { padding: 3em 0 5em }
 menu { list-style: circle }
 li:focus-within { list-style: disc }
+.jumpy { list-style: disc; margin: auto }
+.jumpy ::marker { color: deepskyblue; content: "# " }
 
-[hidden] { display: none }
-:target { display: contents }
+.sz { position: relative }
+.sz::before { position: absolute; content: "s"; filter: opacity(38.2%) }
 
-main,
-footer,
-article,
-header,
-section {
-  contain: layout;
-}
+/* display upon jump */
+[hidden]:not(:target){ display: none }

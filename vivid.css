@@ -1,0 +1,43 @@
+.vivid {}
+.doom {}
+.lol {}
+
+::selection { background: fuchsia; color: purple }
+html { background-color: plum; color: purple }
+:any-link:hover { color: mediumturquoise }
+.let { background-color: violet; accent-color: indigo }
+
+@media (prefers-contrast: more) {
+  html { background-color: black }
+  .let { background-color: black }
+}
+
+@media (prefers-color-scheme: dark) {
+  html { background: purple; color: plum; accent-color: fuchsia }
+  [href]:hover { color: mediumturquoise }
+  .bloom { background: black; color: mediumpurple }
+  .let { color: violet; accent-color: violet }
+  .skool { color: salmon }
+  .swamp { color: chartreuse }
+  .kink { color: hotpink }
+  .wink { color: violet }
+  .sky { color: skyblue }
+  .deeb { color: deepskyblue }
+  .deep { color: deeppink }
+  .abc { color: #abc }
+  .bad { color: #bad }
+  .bae { color: #bae }
+  .bea { color: #bea }
+  .bed { color: #bed }
+  .bee { color: #bee }
+  .dab { color: #dab }
+  .dad { color: #dad }
+  .eac { color: #eac }
+  .eae { color: #eae }
+  .ebb { color: #ebb }
+  .edd { color: #edd }
+  .ece { color: #ece }
+  .edc { color: #edc }
+  .cbd { color: #cbd }
+  .dbc { color: #dbc }
+}
