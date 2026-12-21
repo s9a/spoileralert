@@ -1,6 +1,5 @@
 ::selection { background: #d9f; color: #113 }
 [href] { background: transparent; color: inherit }
-[href]:hover {}
 .ehue { mix-blend-mode: hue }
 kbd { filter: grayscale(100%) }
 .monochrome { filter: saturate(0) }
@@ -9,10 +8,8 @@ kbd { filter: grayscale(100%) }
 p { background: transparent }
 
 /* 
-.depth { color: #3be; background: #315 }.jet  { background: black; color: black }
-.depth { color: #3be; background: #315 }.fuchsia { background: fuchsia; color: fuchsia }
 .sky { background: #9be; color: #9be }
-.depth { color: #3be; background: #315 }.jet  { background: black; color: black }
+.jet  { background: black; color: black }
 .depth { color: #3be; background: #315 }
 .twins { background-image: linear-gradient(.4turn, deepskyblue, fuchsia)  }
 .twins { background-image: linear-gradient(.3turn, darkslategray, indigo, purple)  }
@@ -21,8 +18,8 @@ p { background: transparent }
  */
 
 @media screen and (prefers-color-scheme: dark) {
-  html { color: #abe; background: indigo }
-  header { background-color: darkslateblue; color: deeppink }
+  html { color: #bbb; background: #1e1a1c }
+  header { background-color: #215 }
   .shy { color: #3be }
   .raven  { color: violet }
   .plum {  color: plum }
@@ -51,7 +48,7 @@ p { background: transparent }
   .pvp { color: #eae }
   .qotd {  }
   .rmlb {  }
-  .ruok { color: #5af }
+  .ruok { color: #6cf }
   .tftt {  }
   .tgal { color: #7af  }
   .tysm {  }
@@ -65,7 +62,7 @@ p { background: transparent }
     background-color: #edd;
     background-image: radial-gradient(#ecd, #dcf);
   }
-  header { background-color: #abf; color: #1a1a1a }
+  header { background-color: #abf }
   .bae { background-color: #bae }
   .raven { background-color: violet }
   .plum {  background-color: plum }
@@ -85,7 +82,7 @@ p { background: transparent }
   .myl { background-color: #8bf; }
   .pmji { background-color: #6af }
   .pvp { background-color: #eae }
-  .ruok { background-color: #5af }
+  .ruok { background-color: #6cf }
   .tgal { background-color: #7af  }
   .xqzt { background-color: #aaf }
 }
