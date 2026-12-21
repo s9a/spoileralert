@@ -22,6 +22,10 @@ html { background-color: plum; color: purple }
   .kink { color: hotpink }
   .wink { color: violet }
   .sky { color: skyblue }
+  .pen { color: #6cd }
+  .qen { color: #3be }
+  .den { color: #e6d }
+  .ben { color: #ea6 }
   .deeb { color: deepskyblue }
   .deep { color: deeppink }
   .abc { color: #abc }
@@ -40,4 +44,13 @@ html { background-color: plum; color: purple }
   .edc { color: #edc }
   .cbd { color: #cbd }
   .dbc { color: #dbc }
+}
+
+@media (forced-colors: active) {
+  [class] {
+    background-image: none;
+    backdrop-filter: none;
+    filter: none;
+    mix-blend-mode: normal;
+  }
 }
