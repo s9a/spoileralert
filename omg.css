@@ -1,31 +1,22 @@
 ::selection { background: #d9f; color: #113 }
 [href] { background: transparent; color: inherit }
 .ehue { mix-blend-mode: hue }
-kbd { filter: grayscale(100%) }
-.monochrome { filter: saturate(0) }
 .echoes { text-shadow: 33em 0 0, -33em 0 0  }
-.psych { box-shadow: 0 0 1ch 0 darkmagenta }
-p { background: transparent }
-
-/* 
-.sky { background: #9be; color: #9be }
-.jet  { background: black; color: black }
-.depth { color: #3be; background: #315 }
-.twins { background-image: linear-gradient(.4turn, deepskyblue, fuchsia)  }
-.twins { background-image: linear-gradient(.3turn, darkslategray, indigo, purple)  }
-.mnisota { background-image: linear-gradient(deepskyblue, skyblue) }
-.mnisota { background-image: conic-gradient(mediumblue, darkblue) }
- */
+.psych { box-shadow: 0 0 .3ch 0 darkmagenta }
+.depth { box-shadow: 0 0 .2ch 0 dimgray }
 
 @media screen and (prefers-color-scheme: dark) {
-  html { color: #bbb; background: #1e1a1c }
-  header { background-color: #215 }
+  html { color: #b5b1b3; background: #1e1a1c }
+  html { color: #bab2b8; background: #20181e }
+  .clean { color: #bab2b8 }
   .shy { color: #3be }
+  .jet  { background-color: #0a0a0a }
   .raven  { color: violet }
   .plum {  color: plum }
   .orchid { color: orchid }
   .bae { color: #bae; background: transparent }
   .esh { color: #8ed }
+  .f2f { color: #4781ff }
   .gigo {  }
   .gmta { color: plum }
   .gtfo { color: #e98 }
@@ -34,10 +25,10 @@ p { background: transparent }
   .lyl { color: #bbc }
   .khyf { color: #eae }
   .kotl {  }
-  .kwim { color: #b6f }
-  .mego { color: #3be }
+  .kwim { color: #c7f }
+  .mego { color: #7ce }
   .messy { color: #eae }
-  .mhbfy { color: #e5b }
+  .mhbfy { color: #e6b }
   .musm { color: #b6f }
   .myl { color: #8bf; }
   .omik {  }
@@ -50,34 +41,33 @@ p { background: transparent }
   .rmlb {  }
   .ruok { color: #6cf }
   .tftt {  }
-  .tgal { color: #7af  }
+  .tgal { color: #7af }
   .tysm {  }
   .xqzt { color: #aaf }
-  .yafiygi {  }  
+  .yafiygi {  }
 }
 
 @media screen and (prefers-color-scheme: light) {
-  html { 
-    color: #1a1a1a;
-    background-color: #edd;
-    background-image: radial-gradient(#ecd, #dcf);
-  }
-  header { background-color: #abf }
+  header { background-color: #abe }
+  html { color: #20181e; background-color: #e3dbe1 }
+  a { color: #1e1a1c }
+  .jet  { color: #0a0a0a }
   .bae { background-color: #bae }
   .raven { background-color: violet }
   .plum {  background-color: plum }
   .orchid { background-color: orchid }
   .esh { background-color: #8ed } 
+  .f2f { background-color: #4781ff }
   .gmta { background-color: plum }
   .gtfo { background-color: #e98 }
   .jfi { background-color: #edc }
   .lmtc { background-color: #8be }
   .lyl { background-color: #bbc }
   .khyf { background-color: #eae }
-  .kwim { background-color: #b6f }
-  .mego { background-color: #3be }
+  .kwim { background-color: #c7f }
+  .mego { background-color: #7ce }
   .messy { background-color: #eae }
-  .mhbfy { background-color: #e2a }
+  .mhbfy { background-color: #e6b }
   .musm { background-color: #b6f }
   .myl { background-color: #8bf; }
   .pmji { background-color: #6af }
@@ -100,7 +90,13 @@ p { background: transparent }
   }
 }
 
+.desaturate { filter: saturate(0) }
 .transparent { background: transparent }
+.bleep { background: #82f }
+.bleep * {  color: transparent }
+.bleep a { background: #55a }
+.bleep b { background: #e5b }
+.bleep p { background: #aae; transform: rotate(108deg) }
 
 /*
 /\/\/\/
