@@ -5,7 +5,7 @@
 [rel=nofollow] { text-decoration-style: dashed }
 :any-link:hover { text-decoration-style: double }
 .listener { font: 0/0 sans-serif; contain: strict }
-.bin { list-style-type: none }
+.bin { list-style-type: none; padding: 1em }
 .circle { list-style-type: circle }
 .disc { list-style-type: disc }
 .nimbus { flex-flow: column; display: flex }
@@ -14,7 +14,6 @@ b strong { font-size: 1.618em }
 .rabid { font-size: 1.382em  }
 .byte { font-size: 1.382em  }
 .pyte { font-size: 1.236em  }
-.pad { padding: 1em }
 .spread { letter-spacing: 1pc }
 .surreal { float: inline-end }
 .surround {}
@@ -22,7 +21,9 @@ b strong { font-size: 1.618em }
 .winds { text-indent: 1ch }
 .widen { margin-inline: -2em; padding-inline: 3em 2em }
 .hippen { font-size: 0; line-height: 0; margin: 0 }
+.cursive { font-family: cursive }
 .fantasy { font-family: fantasy }
+.sans { font-family: sans-serif }
 .bold { font-weight: bold }
 blockquote { display: contents }
 .khalifa { font: bold unset sans-serif }
@@ -35,7 +36,7 @@ blockquote { display: contents }
   li, p { max-width: 38em; }
 }
 
-html {  font-family: sans-serif; font-size: max(22px, 3vmin) }
+html { font-size: max(22px, 3vmin) }
 h1 { font-size: 1.382em; margin: 0 }
 h2 { font-size: 2.618em; font-weight: 500; margin: 0 }
 h3 { font-size: 1.382em; font-weight: 500; margin: 0 }
@@ -43,9 +44,9 @@ header { display: flow-root; padding: 1em }
 header em { float: inline-end }
 body { display: flex; flex-flow: column; margin: 0; overflow-wrap: anywhere }
 main { display: flex; flex-flow: column; padding: 0 }
-article { display: flex; flex-flow: column; margin: 2em auto; padding-inline: 1em }
-aside  { margin: 2em auto; padding: 1em }
-section { display: flex; flex-flow: column; margin: 2em auto; padding-inline: 1em }
+article { display: flex; flex-flow: column; margin: 1em auto; padding: 1em }
+aside  { margin: 1em auto; padding-block: 1em }
+section { display: flex; flex-flow: column; margin: 1em auto; padding: 1em }
 footer { margin: 2em auto }
 main > footer { display: flex; flex-flow: column; padding-inline: 1em }
 div { display: flex; flex-flow: column; margin: 2em auto; padding-inline: 1em }
@@ -59,6 +60,8 @@ samp { font-family: inherit }
 li:focus-within { list-style-type: disc }
 p { margin-block: 1ch 1em }
 
+.pad { padding: 1rem }
+.padblock { padding-block: 1rem }
 .jumpy { list-style: disc; margin: auto }
 .jumpy ::marker { content: "# " }
 .sz { position: relative }
